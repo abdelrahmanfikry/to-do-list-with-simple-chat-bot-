@@ -1,0 +1,20 @@
+{
+ "name": "سجل أهدافي وخطتي اليومية",
+ "short_name": "أهدافي",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "dir": "rtl",
+ "lang": "ar",
+ "background_color": "#ffffff",
+ "theme_color": "#b8182c",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ],
+ "description": "سجّل أهدافك وقسّمها لمهام يومية: فلترة وبحث، تنبيه بالمستحق والمتأخر، وعدّاد إنجاز — يشتغل من غير نت."
+}
